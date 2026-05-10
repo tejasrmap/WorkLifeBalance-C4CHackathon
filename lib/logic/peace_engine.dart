@@ -31,14 +31,17 @@ class PeaceEngine {
   // INSIGHT MESSAGE
   static String insight(double sleep, double work, double social, double screen) {
 
-    if (sleep < 6 && work > 9)
+    if (sleep < 6 && work > 9) {
       return "You worked hard but your body didn't recover";
+    }
 
-    if (social < 1)
+    if (social < 1) {
       return "Your day lacked human connection";
+    }
 
-    if (screen > 6)
+    if (screen > 6) {
       return "Your mind had heavy digital exposure";
+    }
 
     return "Your day feels fairly balanced";
   }
